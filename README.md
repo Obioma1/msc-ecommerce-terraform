@@ -129,7 +129,7 @@ Two baseline configurations were tested:
 | Maximum instances | 3 | 3 |
 | Scaling policy | 50% CPU target tracking, 300 s warm-up | Unchanged |
 
-The original baseline was not tuned for concurrency, so the October gap between the architectures reflects that configuration as well as the architectures themselves.
+The original baseline was not tuned for concurrency, so the October gap between the architectures reflects that configuration as well as the architectures themselves. The configuration files for the tuned baseline are in the tuned-baseline/ folder.
 
 ### 3.3 Terraform Remote State Management
 
